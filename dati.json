@@ -840,7 +840,7 @@
       "object": "page",
       "id": "52f144dd-863d-834b-bfd4-819c6a84e3f5",
       "created_time": "2026-09-04T09:12:00.000Z",
-      "last_edited_time": "2026-09-05T10:38:00.000Z",
+      "last_edited_time": "2026-12-15T09:27:00.000Z",
       "created_by": {
         "object": "user",
         "id": "d1c89719-3b72-4bca-8519-7a7986acf4a7"
@@ -879,9 +879,9 @@
           "id": "mnd_",
           "type": "status",
           "status": {
-            "id": "11eee72f-7540-4519-805d-668ca2535b24",
-            "name": "In corso",
-            "color": "purple"
+            "id": "1b4535cc-d201-424f-b810-93f9857ce915",
+            "name": "Completato",
+            "color": "pink"
           }
         },
         "Esame/modulo": {
@@ -2208,7 +2208,7 @@
       "object": "page",
       "id": "9fd144dd-863d-83e1-902b-815757ccab21",
       "created_time": "2026-09-04T09:12:00.000Z",
-      "last_edited_time": "2026-09-05T10:38:00.000Z",
+      "last_edited_time": "2026-12-15T09:27:00.000Z",
       "created_by": {
         "object": "user",
         "id": "d1c89719-3b72-4bca-8519-7a7986acf4a7"
@@ -2247,9 +2247,9 @@
           "id": "mnd_",
           "type": "status",
           "status": {
-            "id": "11eee72f-7540-4519-805d-668ca2535b24",
-            "name": "In corso",
-            "color": "purple"
+            "id": "1b4535cc-d201-424f-b810-93f9857ce915",
+            "name": "Completato",
+            "color": "pink"
           }
         },
         "Esame/modulo": {
@@ -2664,7 +2664,7 @@
       "object": "page",
       "id": "7a2144dd-863d-82f2-b051-018a0f746107",
       "created_time": "2026-09-04T09:12:00.000Z",
-      "last_edited_time": "2026-09-05T10:38:00.000Z",
+      "last_edited_time": "2026-12-15T09:28:00.000Z",
       "created_by": {
         "object": "user",
         "id": "d1c89719-3b72-4bca-8519-7a7986acf4a7"
@@ -2703,9 +2703,9 @@
           "id": "mnd_",
           "type": "status",
           "status": {
-            "id": "11eee72f-7540-4519-805d-668ca2535b24",
-            "name": "In corso",
-            "color": "purple"
+            "id": "1b4535cc-d201-424f-b810-93f9857ce915",
+            "name": "Completato",
+            "color": "pink"
           }
         },
         "Esame/modulo": {
@@ -2740,7 +2740,7 @@
       "object": "page",
       "id": "cc3144dd-863d-83b1-9d05-81def3c75e32",
       "created_time": "2026-09-04T09:12:00.000Z",
-      "last_edited_time": "2026-09-05T10:38:00.000Z",
+      "last_edited_time": "2026-12-15T09:28:00.000Z",
       "created_by": {
         "object": "user",
         "id": "d1c89719-3b72-4bca-8519-7a7986acf4a7"
@@ -2779,9 +2779,9 @@
           "id": "mnd_",
           "type": "status",
           "status": {
-            "id": "11eee72f-7540-4519-805d-668ca2535b24",
-            "name": "In corso",
-            "color": "purple"
+            "id": "1b4535cc-d201-424f-b810-93f9857ce915",
+            "name": "Completato",
+            "color": "pink"
           }
         },
         "Esame/modulo": {
@@ -5704,7 +5704,7 @@
       "object": "page",
       "id": "d59144dd-863d-834c-8edc-8192d9b84ded",
       "created_time": "2026-09-04T09:12:00.000Z",
-      "last_edited_time": "2026-09-05T10:38:00.000Z",
+      "last_edited_time": "2026-12-15T09:28:00.000Z",
       "created_by": {
         "object": "user",
         "id": "d1c89719-3b72-4bca-8519-7a7986acf4a7"
@@ -5743,9 +5743,9 @@
           "id": "mnd_",
           "type": "status",
           "status": {
-            "id": "11eee72f-7540-4519-805d-668ca2535b24",
-            "name": "In corso",
-            "color": "purple"
+            "id": "1b4535cc-d201-424f-b810-93f9857ce915",
+            "name": "Completato",
+            "color": "pink"
           }
         },
         "Esame/modulo": {
